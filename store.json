@@ -30,22 +30,6 @@
  ],
  "products": [
   {
-   "id": "s1",
-   "cat": "original",
-   "name": "كاميرا خارجية 5 ميجا (مثال)",
-   "price": 250,
-   "oldPrice": 0,
-   "desc": "منتج تجريبي، عدّليه أو احذفيه من لوحة التحكم.",
-   "specs": "دقة 5 ميجا\nرؤية ليلية\nمقاومة للماء",
-   "images": [
-    "uploads/my3l6lsg3ivls.jpg"
-   ],
-   "available": true,
-   "featured": true,
-   "visible": true,
-   "sample": false
-  },
-  {
    "id": "s2",
    "cat": "original",
    "name": "كاميرا داخلية 4 ميجا (مثال)",
