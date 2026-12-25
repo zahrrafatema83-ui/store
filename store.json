@@ -53,11 +53,13 @@
    "oldPrice": 0,
    "desc": "منتج تجريبي.",
    "specs": "دقة 4 ميجا\nمايك مدمج",
-   "images": [],
+   "images": [
+    "uploads/my3la1hz690mb.jpg"
+   ],
    "available": true,
    "featured": false,
    "visible": true,
-   "sample": true
+   "sample": false
   },
   {
    "id": "s3",
