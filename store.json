@@ -1,118 +1,122 @@
 {
-    "rev": 1,
-    "settings": {
-        "name": "اسيد تيك",
-        "tagline": "للحلول الأمنية",
-        "slogan": "أمانك .. أولويتنا",
-        "about": "كاميرات مراقبة، أجهزة بصمة، انتركم منزلي، مركزات قواب وصيانة دورية.",
-        "whatsapp": "",
-        "facebook": "",
-        "instagram": "",
-        "currency": "د.ل",
-        "address": "",
-        "note": ""
-    },
-    "categories": [
-        {
-            "id": "original",
-            "name": "كاميرات أصلية",
-            "visible": true
-        },
-        {
-            "id": "commercial",
-            "name": "كاميرات تجارية",
-            "visible": true
-        },
-        {
-            "id": "memory",
-            "name": "ميموري",
-            "visible": true
-        }
-    ],
-    "products": [
-        {
-            "id": "s1",
-            "cat": "original",
-            "name": "كاميرا خارجية 5 ميجا (مثال)",
-            "price": 250,
-            "oldPrice": 0,
-            "desc": "منتج تجريبي، عدّليه أو احذفيه من لوحة التحكم.",
-            "specs": "دقة 5 ميجا\nرؤية ليلية\nمقاومة للماء",
-            "images": [],
-            "available": true,
-            "featured": true,
-            "visible": true,
-            "sample": true
-        },
-        {
-            "id": "s2",
-            "cat": "original",
-            "name": "كاميرا داخلية 4 ميجا (مثال)",
-            "price": 190,
-            "oldPrice": 0,
-            "desc": "منتج تجريبي.",
-            "specs": "دقة 4 ميجا\nمايك مدمج",
-            "images": [],
-            "available": true,
-            "featured": false,
-            "visible": true,
-            "sample": true
-        },
-        {
-            "id": "s3",
-            "cat": "commercial",
-            "name": "كاميرا واي فاي متحركة (مثال)",
-            "price": 120,
-            "oldPrice": 0,
-            "desc": "منتج تجريبي.",
-            "specs": "تدوير 360\nتحكم من التليفون",
-            "images": [],
-            "available": true,
-            "featured": true,
-            "visible": true,
-            "sample": true
-        },
-        {
-            "id": "s4",
-            "cat": "commercial",
-            "name": "كاميرا خارجية 2 ميجا (مثال)",
-            "price": 85,
-            "oldPrice": 0,
-            "desc": "منتج تجريبي.",
-            "specs": "دقة 2 ميجا",
-            "images": [],
-            "available": true,
-            "featured": false,
-            "visible": true,
-            "sample": true
-        },
-        {
-            "id": "s5",
-            "cat": "memory",
-            "name": "ميموري 64 جيجا (مثال)",
-            "price": 35,
-            "oldPrice": 0,
-            "desc": "منتج تجريبي.",
-            "specs": "Class 10",
-            "images": [],
-            "available": true,
-            "featured": false,
-            "visible": true,
-            "sample": true
-        },
-        {
-            "id": "s6",
-            "cat": "memory",
-            "name": "ميموري 128 جيجا (مثال)",
-            "price": 60,
-            "oldPrice": 0,
-            "desc": "منتج تجريبي.",
-            "specs": "Class 10",
-            "images": [],
-            "available": true,
-            "featured": false,
-            "visible": true,
-            "sample": true
-        }
-    ]
+ "settings": {
+  "name": "اسيد تيك",
+  "tagline": "للحلول الأمنية",
+  "slogan": "أمانك .. أولويتنا",
+  "about": "كاميرات مراقبة، أجهزة بصمة، انتركم منزلي، مركزات قواب وصيانة دورية.",
+  "currency": "د.ل",
+  "address": "",
+  "note": "",
+  "whatsapp": "",
+  "facebook": "",
+  "instagram": ""
+ },
+ "categories": [
+  {
+   "id": "original",
+   "name": "كاميرات أصلية",
+   "visible": true
+  },
+  {
+   "id": "commercial",
+   "name": "كاميرات تجارية",
+   "visible": true
+  },
+  {
+   "id": "memory",
+   "name": "ميموري",
+   "visible": true
+  },
+  {
+   "id": "my3ku1eic2tqo",
+   "name": "خبزه",
+   "visible": true
+  }
+ ],
+ "products": [
+  {
+   "id": "s1",
+   "cat": "original",
+   "name": "كاميرا خارجية 5 ميجا (مثال)",
+   "price": 250,
+   "oldPrice": 0,
+   "desc": "منتج تجريبي، عدّليه أو احذفيه من لوحة التحكم.",
+   "specs": "دقة 5 ميجا\nرؤية ليلية\nمقاومة للماء",
+   "images": [],
+   "available": true,
+   "featured": true,
+   "visible": true,
+   "sample": true
+  },
+  {
+   "id": "s2",
+   "cat": "original",
+   "name": "كاميرا داخلية 4 ميجا (مثال)",
+   "price": 190,
+   "oldPrice": 0,
+   "desc": "منتج تجريبي.",
+   "specs": "دقة 4 ميجا\nمايك مدمج",
+   "images": [],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": true
+  },
+  {
+   "id": "s3",
+   "cat": "commercial",
+   "name": "كاميرا واي فاي متحركة (مثال)",
+   "price": 120,
+   "oldPrice": 0,
+   "desc": "منتج تجريبي.",
+   "specs": "تدوير 360\nتحكم من التليفون",
+   "images": [],
+   "available": true,
+   "featured": true,
+   "visible": true,
+   "sample": true
+  },
+  {
+   "id": "s4",
+   "cat": "commercial",
+   "name": "كاميرا خارجية 2 ميجا (مثال)",
+   "price": 85,
+   "oldPrice": 0,
+   "desc": "منتج تجريبي.",
+   "specs": "دقة 2 ميجا",
+   "images": [],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": true
+  },
+  {
+   "id": "s5",
+   "cat": "memory",
+   "name": "ميموري 64 جيجا (مثال)",
+   "price": 35,
+   "oldPrice": 0,
+   "desc": "منتج تجريبي.",
+   "specs": "Class 10",
+   "images": [],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": true
+  },
+  {
+   "id": "s6",
+   "cat": "memory",
+   "name": "ميموري 128 جيجا (مثال)",
+   "price": 60,
+   "oldPrice": 0,
+   "desc": "منتج تجريبي.",
+   "specs": "Class 10",
+   "images": [],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": true
+  }
+ ]
 }
