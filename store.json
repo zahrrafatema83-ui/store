@@ -63,17 +63,19 @@
   },
   {
    "id": "s5",
-   "cat": "memory",
-   "name": "ميموري 64 جيجا (مثال)",
-   "price": 35,
+   "cat": "original",
+   "name": "كميرا داهوا كلر فيو 4ك",
+   "price": 800,
    "oldPrice": 0,
-   "desc": "منتج تجريبي.",
-   "specs": "Class 10",
-   "images": [],
+   "desc": "واي واي وممري.",
+   "specs": "4k color wiz",
+   "images": [
+    "uploads/my4whzpkhojpz.jpg"
+   ],
    "available": true,
    "featured": false,
    "visible": true,
-   "sample": true
+   "sample": false
   },
   {
    "id": "s6",
