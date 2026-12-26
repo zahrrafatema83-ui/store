@@ -30,22 +30,6 @@
  ],
  "products": [
   {
-   "id": "s2",
-   "cat": "original",
-   "name": "كاميرا داخلية 4 ميجا (مثال)",
-   "price": 190,
-   "oldPrice": 0,
-   "desc": "منتج تجريبي.",
-   "specs": "دقة 4 ميجا\nمايك مدمج",
-   "images": [
-    "uploads/my3la1hz690mb.jpg"
-   ],
-   "available": true,
-   "featured": false,
-   "visible": true,
-   "sample": false
-  },
-  {
    "id": "s3",
    "cat": "commercial",
    "name": "كاميرا واي فاي متحركة (مثال)",
