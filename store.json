@@ -53,7 +53,9 @@
    "oldPrice": 0,
    "desc": "طاقه شمسيه شفره وممري.",
    "specs": "2.3k",
-   "images": [],
+   "images": [
+    "uploads/my4wfhtlfqpfm.jpg"
+   ],
    "available": true,
    "featured": false,
    "visible": true,
