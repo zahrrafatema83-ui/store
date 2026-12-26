@@ -31,17 +31,19 @@
  "products": [
   {
    "id": "s3",
-   "cat": "commercial",
+   "cat": "original",
    "name": "كاميرا واي فاي متحركة (مثال)",
-   "price": 120,
+   "price": 1200,
    "oldPrice": 0,
-   "desc": "منتج تجريبي.",
+   "desc": "كميرا داهوا اصليه شفره وممري",
    "specs": "تدوير 360\nتحكم من التليفون",
-   "images": [],
+   "images": [
+    "uploads/my4tzzssueato.jpg"
+   ],
    "available": true,
    "featured": true,
    "visible": true,
-   "sample": true
+   "sample": false
   },
   {
    "id": "s4",
