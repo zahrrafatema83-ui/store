@@ -47,17 +47,17 @@
   },
   {
    "id": "s4",
-   "cat": "commercial",
-   "name": "كاميرا خارجية 2 ميجا (مثال)",
-   "price": 85,
+   "cat": "original",
+   "name": "كاميرا Dahua مع ضمان",
+   "price": 800,
    "oldPrice": 0,
-   "desc": "منتج تجريبي.",
-   "specs": "دقة 2 ميجا",
+   "desc": "طاقه شمسيه شفره وممري.",
+   "specs": "2.3k",
    "images": [],
    "available": true,
    "featured": false,
    "visible": true,
-   "sample": true
+   "sample": false
   },
   {
    "id": "s5",
