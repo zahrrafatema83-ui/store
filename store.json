@@ -30,6 +30,22 @@
  ],
  "products": [
   {
+   "id": "my5lkxa01666w",
+   "cat": "original",
+   "name": "Uniarch3k",
+   "price": 700,
+   "oldPrice": 0,
+   "desc": "wifi",
+   "specs": "‏5mp",
+   "images": [
+    "uploads/my5lktb3w3lim.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "s3",
    "cat": "original",
    "name": "كاميرا Dahua",
