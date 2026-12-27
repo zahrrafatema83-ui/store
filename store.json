@@ -79,17 +79,19 @@
   },
   {
    "id": "s6",
-   "cat": "memory",
-   "name": "ميموري 128 جيجا (مثال)",
+   "cat": "original",
+   "name": "باندا دبل عدسه",
    "price": 60,
-   "oldPrice": 0,
-   "desc": "منتج تجريبي.",
-   "specs": "Class 10",
-   "images": [],
+   "oldPrice": 840,
+   "desc": "3mb. لكل عدسه2.8",
+   "specs": "اصلي يحتاج واي فاي وكهرباء",
+   "images": [
+    "uploads/my5lhzymkjkgo.jpg"
+   ],
    "available": true,
    "featured": false,
    "visible": true,
-   "sample": true
+   "sample": false
   }
  ]
 }
