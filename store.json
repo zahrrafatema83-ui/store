@@ -30,6 +30,22 @@
  ],
  "products": [
   {
+   "id": "my5m4lap15bsb",
+   "cat": "original",
+   "name": "Hik vison",
+   "price": 1485,
+   "oldPrice": 0,
+   "desc": "اصليه مع ضمان دبل عدسه رؤيه ليليه ممتازه",
+   "specs": "طاقه شمسيه 4mp",
+   "images": [
+    "uploads/my5m41jxmaag0.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my5lxh8b9lha4",
    "cat": "commercial",
    "name": "solar dual linkage",
