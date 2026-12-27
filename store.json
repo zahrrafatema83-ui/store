@@ -30,6 +30,24 @@
  ],
  "products": [
   {
+   "id": "my5lxh8b9lha4",
+   "cat": "original",
+   "name": "solar dual linkage",
+   "price": 1650,
+   "oldPrice": 0,
+   "desc": "دبل عدسه زومX10 حقيقي",
+   "specs": "تربط شفرة و wifi",
+   "images": [
+    "uploads/my5lwj5mwa9r0.jpg",
+    "uploads/my5lwvd6ct9g4.jpg",
+    "uploads/my5lxboey1umk.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my5lr6dfq77ia",
    "cat": "original",
    "name": "‏uniarch",
