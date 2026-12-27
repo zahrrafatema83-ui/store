@@ -30,6 +30,22 @@
  ],
  "products": [
   {
+   "id": "my5lnm533kici",
+   "cat": "original",
+   "name": "‏panda",
+   "price": 660,
+   "oldPrice": 0,
+   "desc": "ممري وشفره",
+   "specs": "3mp تدعم الممري الي 512",
+   "images": [
+    "uploads/my5lnicvh857a.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my5lkxa01666w",
    "cat": "original",
    "name": "Uniarch3k",
