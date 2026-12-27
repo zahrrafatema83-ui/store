@@ -30,6 +30,20 @@
  ],
  "products": [
   {
+   "id": "my5m7zfwsxrfj",
+   "cat": "original",
+   "name": "Ezviz",
+   "price": 0,
+   "oldPrice": 0,
+   "desc": "",
+   "specs": "",
+   "images": [],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my5m4lap15bsb",
    "cat": "original",
    "name": "Hik vison",
