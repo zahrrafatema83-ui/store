@@ -30,6 +30,25 @@
  ],
  "products": [
   {
+   "id": "my5lr6dfq77ia",
+   "cat": "original",
+   "name": "‏uniarch",
+   "price": 515,
+   "oldPrice": 0,
+   "desc": "3k 5mp",
+   "specs": "واي فاي وممري",
+   "images": [
+    "uploads/my5lpz3mmga6q.jpg",
+    "uploads/my5lqa9uxotw6.jpg",
+    "uploads/my5lqnhc1yn3q.jpg",
+    "uploads/my5lqz17d7875.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my5lnm533kici",
    "cat": "original",
    "name": "‏panda",
