@@ -30,6 +30,25 @@
  ],
  "products": [
   {
+   "id": "my7urqod8o83r",
+   "cat": "original",
+   "name": "Imou Bullet 2E",
+   "price": 550,
+   "oldPrice": 580,
+   "desc": ": كاميرا مراقبة خارجية ذكية.\nالدقة: 3MP – 2304 × 1296 بكسل.\nالاتصال: Wi-Fi لاسلكي.\nمصدر الطاقة: كهرباء، وليست بالطاقة الشمسية",
+   "specs": "Human Detection: تمييز الأشخاص وتقليل التنبيهات الخاطئة.\nSmart Full-Color Night Vision: تصوير ليلي ملون.\nMotion-Activated Spotlight: تشغيل الإضاءة عند اكتشاف الحركة.\nRemote Viewing: مشاهدة الكاميرا والتحكم فيها عبر الهاتف.\nIP67: مناسبة للتركيب الخارجي ومقاومة العوامل الجوية.",
+   "images": [
+    "uploads/my7urhvci1v0t.jpg",
+    "uploads/my7urjiqcf1nb.jpg",
+    "uploads/my7url2w4k25y.jpg",
+    "uploads/my7urmb2ycxug.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my7kev96xj5kr",
    "cat": "original",
    "name": "EZVIZ",
