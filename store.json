@@ -30,6 +30,22 @@
  ],
  "products": [
   {
+   "id": "my7v8xdp8jh8j",
+   "cat": "original",
+   "name": "Hikvision DS-2CD1043G2-LIDUF/4G/SL",
+   "price": 550,
+   "oldPrice": 585,
+   "desc": "أصلية من Hikvision.",
+   "specs": "الدقة: 4MP (2560×1440).\nالاتصال: شريحة 4G LTE.\nالرؤية الليلية: Smart Hybrid Light.\nمدى الإضاءة الليلية: حتى 30 متر.\nكشف الأشخاص والمركبات.\nصوت باتجاهين.\nتدعم MicroSD حتى 512GB.\nضغط H.265+.\nمقاومة الماء والغبار IP67.\nالتشغيل: كهرباء 12V.\nالتطبيق: Hik-Connect.",
+   "images": [
+    "uploads/my7v8nfphvcnm.jpg"
+   ],
+   "available": false,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my7v44zntfefe",
    "cat": "original",
    "name": "IMOU Cell 3C – All In One",
