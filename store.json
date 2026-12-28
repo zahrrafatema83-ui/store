@@ -30,6 +30,22 @@
  ],
  "products": [
   {
+   "id": "my7kev96xj5kr",
+   "cat": "original",
+   "name": "EZVIZ",
+   "price": 1700,
+   "oldPrice": 0,
+   "desc": "+\n✅ تعمل بشريحة 4G أو شبكة Wi-Fi\n✅ بطارية مدمجة 5200mAh\n✅ لوح طاقة شمسية ضمن الباقة\n✅ دوران أفقي 340° ورأسي 80°\n✅ رؤية ليلية حتى 15 متر\n✅ كشف ذكي للأشخاص والمركبات\n✅ صوت ثنائي الاتجاه ومتابعة عبر الهاتف\n✅ تدعم ذاكرة MicroSD حتى 512GB\n✅ مقاومة للعوامل الجوية IP65\n\n🏡 مثالية للمزارع والاستراحات والمنازل والمواقع البعيدة",
+   "specs": "دوران ذكي 360° تقريبا\nإمكانية تحريك الكاميرا أفقياً ورأسياً من الهاتف",
+   "images": [
+    "uploads/my7kereubg6do.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my7k5fu0lro8z",
    "cat": "original",
    "name": "IMOU Titan. Z",
