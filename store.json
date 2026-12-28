@@ -30,6 +30,22 @@
  ],
  "products": [
   {
+   "id": "my7jyhxwfny8v",
+   "cat": "original",
+   "name": "كميرا تجاريه",
+   "price": 690,
+   "oldPrice": 0,
+   "desc": "تلاته عدسات مزوده ب 2لوحات طاقه شمسيه مع فلاش للاناره",
+   "specs": "زوم 10x جوده مقابل سعر ممتازه.",
+   "images": [
+    "uploads/my7jxm1w5xa5l.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my5m7zfwsxrfj",
    "cat": "original",
    "name": "Ezviz",
