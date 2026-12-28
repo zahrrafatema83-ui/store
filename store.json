@@ -30,6 +30,24 @@
  ],
  "products": [
   {
+   "id": "my7v44zntfefe",
+   "cat": "original",
+   "name": "IMOU Cell 3C – All In One",
+   "price": 800,
+   "oldPrice": 820,
+   "desc": "كاميرا مراقبة خارجية ذكية بدقة 3 ميجابكسل، تعمل ببطارية قابلة للشحن 5000mAh مع لوح شمسي مدمج",
+   "specs": "**المميزات:**\n\n- تصوير بدقة 3MP\\.\n- اتصال Wi\\-Fi بدون تمديد كابلات\\.\n- بطارية 5000mAh\\.\n- شحن بالطاقة الشمسية\\.\n- رؤية ليلية ملونة\\.\n- كشف الأشخاص والحركة\\.\n- صوت باتجاهين عبر الهاتف\\.\n- مقاومة الماء والغبار IP66\\.\n- تخزين على كارت ذاكرة حتى 256GB\\.",
+   "images": [
+    "uploads/my7v3wqtvy1zi.jpg",
+    "uploads/my7v3ym92apn5.jpg",
+    "uploads/my7v407y3i00x.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my7urqod8o83r",
    "cat": "original",
    "name": "Imou Bullet 2E",
