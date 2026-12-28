@@ -18,13 +18,13 @@
    "visible": true
   },
   {
-   "id": "commercial",
-   "name": "كاميرات تجارية",
+   "id": "memory",
+   "name": "ميموري",
    "visible": true
   },
   {
-   "id": "memory",
-   "name": "ميموري",
+   "id": "commercial",
+   "name": "كاميرات تجارية",
    "visible": true
   }
  ],
