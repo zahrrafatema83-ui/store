@@ -30,6 +30,24 @@
  ],
  "products": [
   {
+   "id": "my7vsc7l2t9sg",
+   "cat": "original",
+   "name": "MOU Bulb Cam – 3MP Wi-Fi E27",
+   "price": 550,
+   "oldPrice": 650,
+   "desc": "هذه الكاميرا تعمل بالكهرباء مباشرة من قاعدة E27، وليست كاميرا بطارية. وهي مخصصة أساساً للاستخدام الداخلي؛ لا تفترض أنها مقاومة للمطر.",
+   "specs": "كاميرا مراقبة ذكية بتصميم مصباح كهربائي، تجمع بين الإضاءة والمراقبة في جهاز واحد.\n\n✨ المميزات:\n\n* دقة تصوير 3MP – 2K.\n* اتصال Wi-Fi.\n* دوران 340° أفقي و90° رأسي.\n* رؤية ليلية ملونة.\n* كشف الأشخاص والمركبات.\n* صوت باتجاهين عبر الهاتف.\n* صفارة إنذار مدمجة.\n* تدعم كارت ذاكرة MicroSD.\n* تركيب مباشر في قاعدة E27.\n\n📱 مشاهدة وتحكم كامل عبر تطبيق",
+   "images": [
+    "uploads/my7vs2hpea3bz.jpg",
+    "uploads/my7vs44b9ruha.jpg",
+    "uploads/my7vs5a3g2btu.jpg"
+   ],
+   "available": true,
+   "featured": false,
+   "visible": true,
+   "sample": false
+  },
+  {
    "id": "my7v8xdp8jh8j",
    "cat": "original",
    "name": "Hikvision DS-2CD1043G2-LIDUF/4G/SL",
